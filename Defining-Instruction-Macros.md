@@ -4,7 +4,7 @@ They are created with Ponder.API.NewInstructionMacro instead of Ponder.API.NewIn
 
 They only have one method:
 
-### InstructionMacro:Run(Chapter chapter, table parameters)
+### ``InstructionMacro:Run(Chapter chapter, table parameters)``
 Ran when chapter:AddInstruction(macroName, parameters) is called. The 2nd argument of AddInstruction is directly passed into the 2nd argument of InstructionMacro.Run.
 
 > ℹ While it is not required, the standard Ponder sets is to store macros in the instructions_cl/macros/ folder. However, they can be anywhere inside of instructions_cl/ and still work fine.
