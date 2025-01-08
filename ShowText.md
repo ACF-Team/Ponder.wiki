@@ -35,6 +35,7 @@ Creates a named text object in the environment.
 ⠀⠀⠀⠀The Y-coordinate position alignment.
 ### ``TextAlignment:TEXT_ALIGN``
 ⠀⠀⠀⠀The X-coordinate alignment of the text itself.
+
 The Garry's Mod wiki page on [MarkupObject:Draw](https://wiki.facepunch.com/gmod/MarkupObject:Draw) best explains this.
 ![](https://files.facepunch.com/wiki/files/70c/8d9bb26dbfc9f9d.png)
 
