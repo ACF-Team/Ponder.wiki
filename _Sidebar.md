@@ -19,16 +19,30 @@
 **Macros**
 * [[MultiParent]]
 
-**Instructions**
-* [[Toolgun Instructions]]
+**Toolgun Instructions**
+* [[ShowToolgun]]
+* [[HideToolgun]]
+* [[MoveToolgunTo]]
+* [[ClickToolgun]]
+
+**Timing Instructions**
 * [[Delay]]
+
+**Model Instructions**
 * [[PlaceModel, RemoveModel]]
 * [[ColorModel]]
 * [[MaterialModel]]
 * [[TransformModel]]
 * [[SetSequence]]
-* [[ShowText, HideText]]
+
+**Text Instructions**
+* [[ShowText]]
+* [[HideText]]
+
+**Camera Instructions**
 * [[MoveCameraLookAt]]
+
+**Sound Instructions**
 * [[PlaySound2D]]
 
 ---
