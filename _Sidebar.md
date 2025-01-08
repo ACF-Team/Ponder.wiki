@@ -16,7 +16,9 @@
 ---
 
 ### **Base Instructions**
+**Macros**
 * [[MultiParent]]
+**Instructions**
 * [[Toolgun Instructions]]
 * [[Delay]]
 * [[PlaceModel, RemoveModel]]
