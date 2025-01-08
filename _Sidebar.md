@@ -29,7 +29,8 @@
 * [[Delay]]
 
 **Model Instructions**
-* [[PlaceModel, RemoveModel]]
+* [[PlaceModel]]
+* [[RemoveModel]]
 * [[ColorModel]]
 * [[MaterialModel]]
 * [[TransformModel]]
