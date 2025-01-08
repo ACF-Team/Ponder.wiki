@@ -1,6 +1,13 @@
 Creates a named text object in the environment.
 
 ## Properties
+### ``Time:number``
+⠀⠀⠀⠀The time the text object starts fading in.
+### ``Length:number``
+⠀⠀⠀⠀The time it takes for the text object to fade-in.
+
+***
+
 ### ``Name:string``
 ⠀⠀⠀⠀The unique identifier for the text object.
 
@@ -23,7 +30,12 @@ Creates a named text object in the environment.
 ***
 
 ### ``Horizontal:TEXT_ALIGN``
-⠀⠀⠀⠀The X-coordinate alignment.
+⠀⠀⠀⠀The X-coordinate position alignment.
+### ``Vertical:TEXT_ALIGN``
+⠀⠀⠀⠀The Y-coordinate position alignment.
+### ``TextAlignment:TEXT_ALIGN``
+⠀⠀⠀⠀The X-coordinate alignment of the text itself.
+The Garry's Mod wiki page on [MarkupObject:Draw](https://wiki.facepunch.com/gmod/MarkupObject:Draw) best explains this.
+![](https://files.facepunch.com/wiki/files/70c/8d9bb26dbfc9f9d.png)
 
-### ``Horizontal:TEXT_ALIGN``
-⠀⠀⠀⠀The X-coordinate alignment.
+
