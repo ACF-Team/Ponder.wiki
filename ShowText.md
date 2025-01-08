@@ -3,7 +3,7 @@ Creates a named text object in the environment.
 ## Properties
 ### ``Time:number``
 ⠀⠀⠀⠀The time the text object starts fading in.
-### ``Length:number``
+### ``Length:number`` (default 0.5)
 ⠀⠀⠀⠀The time it takes for the text object to fade-in.
 
 ***
