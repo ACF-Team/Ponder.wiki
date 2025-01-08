@@ -2,7 +2,7 @@
 
 ---
 
-**Class Definitions**
+### **Class Definitions**
 
 * [[Chapter]]
 * [[Environment]]
@@ -15,25 +15,22 @@
 
 ---
 
-**Base Instructions**
-### Macros
+### **Base Instructions**
 * [[MultiParent]]
-
 * [[Toolgun Instructions]]
-
+* [[Delay]]
+* [[PlaceModel, RemoveModel]]
 * [[ColorModel]]
 * [[MaterialModel]]
-* [[Delay]]
+* [[TransformModel]]
+* [[SetSequence]]
 * [[ShowText, HideText]]
-* [[MultiParent]]
-* [[MultiParent]]
-* [[MultiParent]]
-* [[MultiParent]]
-
+* [[MoveCameraLookAt]]
+* [[PlaySound2D]]
 
 ---
 
-**Developer Reference**
+### **Developer Reference**
 
 * [[Ponder.API Methods]]
 * [[Defining Instructions]]
@@ -42,6 +39,6 @@
 
 ---
 
-**Storyboard Creation**
+### **Storyboard Creation**
 * [[Basic Storyboard]]
 * [[Chapters & the Timing System]]
