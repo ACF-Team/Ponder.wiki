@@ -31,7 +31,7 @@ Places a named model into the environment.
 
 *** 
 
-### ``ParentTo:angle`` (optional)
+### ``ParentTo:string`` (optional)
 ⠀⠀⠀⠀If set, determines the parent of the named model. The parent must have been spawned before this model (ie. the instruction for the parent must be before the instruction of the child)
 
 
