@@ -27,7 +27,7 @@ Places a named model into the environment.
 ### ``RotateFrom:angle`` (default 0, 0, 0)
 ⠀⠀⠀⠀The starting rotation for the model as it pops into the scene.
 ### ``LocalTransform:boolean`` (default true)
-⠀⠀⠀⠀Determines if the ComeFrom and RotateFrom properties are local to the models parent.
+⠀⠀⠀⠀Determines if the ComeFrom and RotateFrom properties are local to the initial position and angle of the model.
 
 *** 
 
