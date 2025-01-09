@@ -11,14 +11,17 @@ Transforms a named model's position, angle, and/or scale over a period of time.
 ### ``Target:string``
 ⠀⠀⠀⠀The named model name for the model you want to transform
 
-### ``Target:string``
-⠀⠀⠀⠀The named model name for the model you want to transform
+### ``Position:vector``
+⠀⠀⠀⠀Optional. If set, the model will move from its current position (before this instruction) to the target position
+### ``Rotation:angle``
+⠀⠀⠀⠀Optional. If set, the model will rotate from its current angles (before this instruction) to the target angles
+### ``Scale:vector``
+⠀⠀⠀⠀Optional. If set, the model will scale from its current position (before this instruction) to the target scale
 
+***
 
-### ``Target:string``
-⠀⠀⠀⠀The named model name for the model you want to transform
-
-
+### ``LocalToParent:boolean`` (default false)
+⠀⠀⠀⠀If true, Position and Rotation should be provided as a local vector/angle to the parent of the target. Otherwise, uses world position/rotation.
 
 ***
 
