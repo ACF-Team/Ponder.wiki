@@ -17,7 +17,9 @@
 
 ### **Base Instructions**
 **Macros**
+* [[FadeLookAtCameraTransition]]
 * [[MultiParent]]
+* [[RecommendStoryboard]]
 
 **Toolgun Instructions**
 * [[ShowToolgun]]
@@ -35,6 +37,8 @@
 * [[MaterialModel]]
 * [[TransformModel]]
 * [[SetSequence]]
+* [[AddHalo]]
+* [[RemoveHalo]]
 
 **Text Instructions**
 * [[ShowText]]
