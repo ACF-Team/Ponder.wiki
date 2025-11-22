@@ -42,13 +42,21 @@
 
 **Text Instructions**
 * [[ShowText]]
+* [[ChangeText]]
 * [[HideText]]
 
 **Camera Instructions**
 * [[MoveCameraLookAt]]
+* [[FadeCameraIn]]
+* [[FadeCameraOut]]
 
 **Sound Instructions**
 * [[PlaySound2D]]
+
+**VGUI Instructions**
+* [[PlacePanel]]
+* [[ChangePanel]]
+* [[RemovePanel]]
 
 ---
 
