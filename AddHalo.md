@@ -31,3 +31,9 @@ Adds a halo to a named model within the environment.
 ⠀⠀⠀⠀If true, sets the render mode of the halo to additive.
 ### ``IgnoreZ:boolean`` (default false)
 ⠀⠀⠀⠀If true, renders the halo through everything.
+
+***
+
+### ``Easing:function`` (default math.ease.InOutQuad)
+
+⠀⠀⠀⠀An easing function for the addition length that takes in a 0 - 1 number and returns a 0 - 1 number. Linear movement can be accomplished using a simple lambda: `function(x) return x end`
