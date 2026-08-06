@@ -20,6 +20,10 @@
 * [[FadeLookAtCameraTransition]]
 * [[MultiParent]]
 * [[RecommendStoryboard]]
+* [[Caption]]
+* [[FlashModel]]
+* [[PlaceModels]]
+* [[RemoveModels]]
 
 **Toolgun Instructions**
 * [[ShowToolgun]]
@@ -44,6 +48,7 @@
 * [[ShowText]]
 * [[ChangeText]]
 * [[HideText]]
+* [[StateText]]
 
 **Camera Instructions**
 * [[MoveCameraLookAt]]
